@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="hi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>राकेश वर्मा 'कर्रा' - बाराबंकी</title>
+    <meta name="description" content="राकेश वर्मा 'कर्रा' से जुड़ें। बाराबंकी की सेवा में समर्पित।">
+    <!-- Favicon -->
+    <link rel="icon" type="image/jpeg" href="lotus-flower-symbol-political-party-sign-bjp-vector-50147469.jpg">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <!-- Google Fonts for Hindi -->
+    <link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Mukta', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #ff9933 0%, #ffffff 50%, #138808 100%);
+            background-attachment: fixed;
+            min-height: 100vh;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .container {
+            max-width: 600px;
+            width: 100%;
+            background: white;
+            border-radius: 30px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            overflow: hidden;
+            animation: fadeIn 0.8s ease-in;
+            position: relative;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .banner-section {
+            position: relative;
+            width: 100%;
+            height: 280px;
+            background: linear-gradient(135deg, #ff9933 0%, #ff7700 100%);
+            overflow: hidden;
+        }
+
+        .banner-image {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center 20%;
+            /* Adjusted for portraits */
+        }
+
+        .banner-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(to top, rgba(0, 0, 0, 0.7) 0%, transparent 100%);
+            padding: 30px 20px 20px;
+        }
+
+        .lang-toggle {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            background: rgba(255, 255, 255, 0.95);
+            padding: 6px 12px;
+            border-radius: 20px;
+            font-size: 14px;
+            font-weight: 700;
+            cursor: pointer;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+            z-index: 10;
+            display: flex;
+            gap: 10px;
+            align-items: center;
+            color: #888;
+            transition: all 0.3s ease;
+            user-select: none;
+        }
+
+        .lang-toggle span.active {
+            color: #ff9933;
+            text-shadow: 0 0 1px rgba(255, 153, 51, 0.5);
+        }
+
+        .lang-toggle:hover {
+            transform: scale(1.05);
+            background: #fff;
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+        }
+
+        .lotus-logo {
+            position: absolute;
+            width: 75px;
+            height: 75px;
+            top: 20px;
+            right: 20px;
+            background: #ffffff;
+            border-radius: 50%;
+            padding: 5px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.4);
+            border: 3px solid #ff9933;
+            animation: pulse 2s infinite;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 10;
+        }
+
+        .lotus-logo img {
+            width: 100%;
+            height: 100%;
+            border-radius: 50%;
+            object-fit: contain;
+        }
+
+        @keyframes pulse {
+
+            0%,
+            100% {
+                transform: scale(1);
+                box-shadow: 0 5px 20px rgba(0, 0, 0, 0.4);
+            }
+
+            50% {
+                transform: scale(1.05);
+                box-shadow: 0 8px 25px rgba(255, 153, 51, 0.6);
+            }
+        }
+
+        .name {
+            color: white;
+            font-size: 32px;
+            font-weight: bold;
+            text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.5);
+            margin-bottom: 5px;
+        }
+
+        .tagline {
+            color: rgba(255, 255, 255, 0.95);
+            font-size: 14px;
+            text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.5);
+        }
+
+        .about {
+            padding: 30px 25px;
+            text-align: center;
+            color: #333;
+            line-height: 1.6;
+            font-size: 15px;
+            background: #f9f9f9;
+        }
+
+        .links-section {
+            padding: 20px 25px 40px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+            gap: 15px;
+        }
+
+        .link-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, #ff9933 0%, #ff7700 100%);
+            color: white;
+            text-decoration: none;
+            padding: 15px 5px;
+            border-radius: 15px;
+            font-weight: 600;
+            font-size: 14px;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(255, 153, 51, 0.3);
+            position: relative;
+            overflow: hidden;
+            text-align: center;
+        }
+
+        .link-item::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: rgba(255, 255, 255, 0.2);
+            transition: left 0.5s ease;
+        }
+
+        .link-item:hover::before {
+            left: 100%;
+        }
+
+        .link-item:hover {
+            transform: translateY(-5px) scale(1.02);
+            box-shadow: 0 8px 25px rgba(255, 153, 51, 0.5);
+        }
+
+        .link-item:active {
+            transform: translateY(-1px) scale(1);
+        }
+
+        .link-icon {
+            font-size: 28px;
+            margin-bottom: 8px;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 15px;
+            color: #555;
+            font-size: 14px;
+            font-weight: 500;
+        }
+
+        /* Language Toggle Classes */
+        .lang-en {
+            display: none;
+        }
+
+        body.en-active .lang-hi {
+            display: none;
+        }
+
+        body.en-active .lang-en {
+            display: inline-block;
+        }
+
+        body.en-active p.lang-en {
+            display: block;
+        }
+
+        body.en-active span.lang-en {
+            display: inline;
+        }
+
+        @media (max-width: 480px) {
+            body {
+                padding: 10px;
+            }
+
+            .container {
+                border-radius: 20px;
+                width: 100%;
+            }
+
+            .banner-section {
+                height: 250px;
+            }
+
+            .name {
+                font-size: 26px;
+            }
+
+            .lotus-logo {
+                width: 65px;
+                height: 65px;
+                top: 15px;
+                right: 15px;
+            }
+
+            .about {
+                font-size: 14px;
+                padding: 25px 20px;
+            }
+
+            .links-section {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 12px;
+                padding: 15px 20px 30px;
+            }
+
+            .link-item {
+                padding: 15px 5px;
+                font-size: 13px;
+                border-radius: 12px;
+            }
+
+            .link-icon {
+                font-size: 24px;
+                margin-bottom: 6px;
+            }
+        }
+
+        /* Extra small devices */
+        @media (max-width: 360px) {
+            .links-section {
+                grid-template-columns: 1fr;
+            }
+
+            .name {
+                font-size: 22px;
+            }
+
+            .about {
+                font-size: 13px;
+                padding: 20px 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <main class="container">
+        <header class="banner-section">
+            <div class="lang-toggle" onclick="toggleLanguage()" title="Switch Language">
+                <span id="btn-hi" class="active">हिन्दी</span>
+                |
+                <span id="btn-en">EN</span>
+            </div>
+
+            <img src="Picture.JPG" alt="राकेश वर्मा 'कर्रा' बैनर - बाराबंकी" class="banner-image">
+
+            <div class="lotus-logo">
+                <img src="lotus-flower-symbol-political-party-sign-bjp-vector-50147469.jpg" alt="Lotus Logo">
+            </div>
+
+            <div class="banner-overlay">
+                <h1 class="name">
+                    <span class="lang-hi">राकेश वर्मा 'कर्रा'</span>
+                    <span class="lang-en">Rakesh Verma 'Karra'</span>
+                </h1>
+                <p class="tagline">
+                    <span class="lang-hi">बाराबंकी की सेवा में समर्पित</span>
+                    <span class="lang-en">Dedicated to the Service of Barabanki</span>
+                </p>
+            </div>
+        </header>
+
+        <section class="about">
+            <p class="lang-hi">बाराबंकी के लोगों की पूरी निष्ठा और प्रतिबद्धता के साथ सेवा के लिए समर्पित। बाराबंकी के
+                विकास और समृद्धि की दिशा में कार्यरत। आइए मिलकर एकता, प्रगति और समग्र विकास के माध्यम से बाराबंकी का एक
+                मजबूत कल बनाएं।</p>
+            <p class="lang-en">Dedicated to serving the people of Barabanki with complete devotion and commitment.
+                Working towards the development and prosperity of Barabanki. Let us build a stronger tomorrow together
+                through unity, progress, and inclusive growth.</p>
+        </section>
+
+        <nav class="links-section">
+            <a href="https://www.facebook.com/profile.php?id=100009867285560" class="link-item" target="_blank"
+                rel="noopener noreferrer">
+                <span class="link-icon"><i class="fa-brands fa-facebook-f"></i></span>
+                <span class="lang-hi">फ़ेसबुक</span>
+                <span class="lang-en">Facebook</span>
+            </a>
+            <a href="https://www.instagram.com/bjprakeshverma?fbclid=IwZXh0bgNhZW0CMTAAYnJpZBEyaFhMeDNPbjNxRThTalA4bXNydGMGYXBwX2lkEDIyMjAzOTE3ODgyMDA4OTIAAR7zP5EedVtuzRMQxcF0P9DFSOF5cW1cczaClGbFqG9hxCiS9HS-FRGgboIKsQ_aem_HalbTmQQo0arRgPagmaTPQ"
+                class="link-item" target="_blank" rel="noopener noreferrer">
+                <span class="link-icon"><i class="fa-brands fa-instagram"></i></span>
+                <span class="lang-hi">इंस्टाग्राम</span>
+                <span class="lang-en">Instagram</span>
+            </a>
+            <a href="https://wa.me/919454160222" class="link-item" target="_blank" rel="noopener noreferrer">
+                <span class="link-icon"><i class="fa-brands fa-whatsapp"></i></span>
+                <span class="lang-hi">व्हाट्सएप</span>
+                <span class="lang-en">WhatsApp</span>
+            </a>
+            <a href="https://chat.whatsapp.com/FUJ3tE8HtTRJgVVP3k92Mo" class="link-item" target="_blank"
+                rel="noopener noreferrer">
+                <span class="link-icon"><i class="fa-solid fa-bullhorn"></i></span>
+                <span class="lang-hi">व्हाट्सएप चैनल</span>
+                <span class="lang-en">WhatsApp Channel</span>
+            </a>
+            <a href="https://youtube.com/@rakeshvermakarra?si=FTC1OGt4RwWu1WZp" class="link-item" target="_blank"
+                rel="noopener noreferrer">
+                <span class="link-icon"><i class="fa-brands fa-youtube"></i></span>
+                <span class="lang-hi">यूट्यूब</span>
+                <span class="lang-en">YouTube</span>
+            </a>
+            <a href="https://x.com/rakeshverma" class="link-item" target="_blank" rel="noopener noreferrer">
+                <span class="link-icon"><i class="fa-brands fa-x-twitter"></i></span>
+                <span class="lang-hi">ट्विटर</span>
+                <span class="lang-en">Twitter</span>
+            </a>
+            <a href="mailto:bjprakeshverma@gmail.com" class="link-item" target="_blank" rel="noopener noreferrer">
+                <span class="link-icon"><i class="fa-solid fa-envelope"></i></span>
+                <span class="lang-hi">ईमेल</span>
+                <span class="lang-en">Email</span>
+            </a>
+            <a href="tel:+919454160222" class="link-item" target="_blank" rel="noopener noreferrer">
+                <span class="link-icon"><i class="fa-solid fa-phone"></i></span>
+                <span class="lang-hi">कॉल</span>
+                <span class="lang-en">Call</span>
+            </a>
+            <a href="https://www.threads.com/@bjprakeshverma?igshid=NTc4MTIwNjQ2YQ==" class="link-item" target="_blank"
+                rel="noopener noreferrer">
+                <span class="link-icon"><i class="fa-brands fa-threads"></i></span>
+                <span class="lang-hi">थ्रेड्स</span>
+                <span class="lang-en">Threads</span>
+            </a>
+        </nav>
+
+        <footer class="footer">
+            <span class="lang-hi">&copy; 2026 राकेश वर्मा 'कर्रा' - बाराबंकी। सर्वाधिकार सुरक्षित।</span>
+            <span class="lang-en">&copy; 2026 Rakesh Verma 'Karra' - Barabanki. All rights reserved.</span>
+        </footer>
+    </main>
+
+    <script>
+        function toggleLanguage() {
+            const body = document.body;
+            const btnHi = document.getElementById('btn-hi');
+            const btnEn = document.getElementById('btn-en');
+            const title = document.querySelector('title');
+
+            body.classList.toggle('en-active');
+
+            if (body.classList.contains('en-active')) {
+                btnHi.classList.remove('active');
+                btnEn.classList.add('active');
+                title.innerText = "Rakesh Verma 'Karra' - Barabanki";
+                document.documentElement.lang = "en";
+            } else {
+                btnEn.classList.remove('active');
+                btnHi.classList.add('active');
+                title.innerText = "राकेश वर्मा 'कर्रा' - बाराबंकी";
+                document.documentElement.lang = "hi";
+            }
+        }
+    </script>
+</body>
+
+</html>
